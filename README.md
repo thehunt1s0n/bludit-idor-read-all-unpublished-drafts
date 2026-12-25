@@ -1,4 +1,4 @@
-# bludit-idor-read-all-unpublished-drafts
+# IDOR in content-get-list lets any author read all users’ unpublished drafts
 
 ## Summary
 
