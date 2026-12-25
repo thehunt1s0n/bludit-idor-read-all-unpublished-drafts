@@ -70,8 +70,7 @@ Proof that we are connected as "user" (attacker)
 
 ![Image 11](evidence/image11.png)
 
-
-Let's send a GET request to : "/admin/ajax/content-get-list?draft=true&query=" with the user's cookie
+Finally, send a GET request to : "/admin/ajax/content-get-list?draft=true&query=" with the user's cookie and observe the response:
 
 ![Image 12](evidence/image12.png)
 
