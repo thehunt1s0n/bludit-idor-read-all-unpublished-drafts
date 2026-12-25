@@ -2,6 +2,7 @@
 
 ## Summary
 
+Bludit through 3.22.0, and 4.0.0-alpha-1, has an Insecure Direct Object Reference (IDOR) / missing authorization vulnerability in the /admin/ajax/content-get-list endpoint (bl-kernel/ajax/content-get-list.php). An authenticated user with the Author role, the lowest privileged role, can read the unpublished drafts, scheduled posts, static pages and sticky pages of every user, including administrators. The endpoint returns the full JSON of each page (title, raw content, owner username and UUID) without the ownership filter that the administration interface applies to Authors.
 
 ## Disclosure & Acknowledgment
 
